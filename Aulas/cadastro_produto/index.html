@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="css/cadastro_produto.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produto</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Cadastro de Produto</h1>
+
+        <form id="produtoForm">
+            <label for="nome">Nome</label>
+            <input type="text" name="nome" id="nome" required>
+
+            <label for="preco">Preço</label>
+            <input type="number" name="preco" id="preco" step="0.10" required>
+
+            <label for="disponibilidade">Disponibilidade</label>
+            <select id="disponibilidade" name="disponibilidade" required>
+                <option value="">Selecione</option>
+                <option value="disponivel">Disponível</option>
+                <option value="indisponivel">Indisponível</option>
+            </select>
+
+            <input type="hidden" id="produtoId">
+
+            <button type="submit">Salvar</button>
+            <button type="button" id="cancelar">Cancelar</button>
+        </form>
+
+        <h2>Lista de Produtos</h2>
+
+        <table id="produtotable">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Preço</th>
+                    <th>Disponibilidade</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="js/cadastro_produto.js"></script>
+</body>
+</html>
