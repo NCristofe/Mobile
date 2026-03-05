@@ -1,0 +1,52 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+
+ul {
+    list-style: disc;
+}
+
+li{
+
+    text-decoration: underline;
+}
+
+li:hover {
+    color: #9e0025;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+   
+}
+
+
+
+input [type= "text"] {
+    padding: 10px;
+    margin-right: 10px;
+    
+
+
+}
+
+input:hover {
+    background: #f0f0f0;
+
+   
+}
+
+button {
+    padding: 8px 12px ;
+    background: #9e0025;
+    color: #fff;
+    border: none ;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+
+button:hover {
+    background: #7a0019;
+   
+}
+
